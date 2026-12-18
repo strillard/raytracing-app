@@ -6,6 +6,8 @@ Original project was in a private repo, so I made this one to make it publicly a
 
 Works on Windows and Linux.
 
+In `/scenes` you can find .toml files that this program uses to generate renders.
+
 ![main_window_2.png](screenshots/main_window_2.png)
 
 ![image_parameters.png](screenshots/image_parameters.png)
