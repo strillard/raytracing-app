@@ -1,0 +1,27 @@
+[camera]
+centre = [0,0,0]
+dir = [0,1,0]
+haut = [0,0,1]
+largeur = 2.667
+hauteur = 2
+dist = 1
+
+[[cones]]
+dir = [0, -0.2, -1]
+sommet = [0, 5, 2]
+taille = 2.5
+angle = 30
+couleur = [1, 0, 0]
+
+[[lumieresPonctuelles]]
+couleur = [0.8, 0.8, 0.8]
+pos = [10, -5, 6]
+
+[[lumieresAmbiantes]]
+couleur = [0.1, 0.1, 0.1]
+
+[[plans]]
+depuisVetP = [[0, -1, 0], [0, 15, 0]]
+couleur = [0.95, 0.55, 0.25]
+ka = 0.1
+

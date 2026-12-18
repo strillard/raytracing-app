@@ -1,0 +1,79 @@
+[camera]
+centre = [0, 0, 2]
+dir = [0, 1, 0]
+haut = [0, 0, 1]
+largeur = 2.667
+hauteur = 2.0
+dist = 1
+
+[[plans]]
+depuisVetP = [[0, 0, 1], [0, 0, -20]]
+couleur = [0.97, 0.87, 0.76]
+reflexion = 0.1
+
+[[plans]]
+depuisVetP = [[0, -1, 0], [0, 50, 0]]
+couleur = [0.97, 0.87, 0.76]
+ka = 0.1
+reflexion = 0.1
+
+[[plans]]
+depuisVetP = [[-1, 0, 0], [25, 0, 0]]
+couleur = [0.47, 0.7, 0.4]
+ka = 0.1
+reflexion = 0.1
+
+[[plans]]
+depuisVetP = [[1, 0, 0], [-25, 0, 0]]
+couleur = [0.82, 0.28, 0.23]
+ka = 0.1
+reflexion = 0.1
+
+[[plans]]
+depuisVetP = [[0, 0, -1], [0, 0, 40]]
+couleur = [0.97, 0.87, 0.76]
+ka = 0.1
+reflexion = 0.1
+
+[[cubes]]
+origine = [-14, 30, -20]
+longueur = 10
+largeur = 10
+hauteur = 25
+couleur = [0.75, 0.75, 1]
+
+[[cylindres]]
+centre = [12, 23, -20]
+rayon = 3.5
+taille = 20
+couleur = [0.95, 0.55, 0.25]
+
+[[cylindres]]
+centre = [-14, 21, -20]
+rayon = 2.5
+taille = 20
+couleur = [0.95, 0.55, 0.25]
+reflexion = 0.6
+
+[[spheres]]
+centre = [11, 24, -3]
+rayon = 3
+couleur = [1, 1, 1]
+kt = 0.85
+reflexion = 0.15
+milieu1 = 1.5
+
+[[cones]]
+dir = [0, 0, -1]
+sommet = [5, 38, -7]
+taille = 15
+angle = 20
+couleur = [1, 0.55, 0.01]
+reflexion = 0.3
+
+[[lumieresAmbiantes]]
+couleur = [0.2, 0.2, 0.2]
+
+[[lumieresPonctuelles]]
+couleur = [0.7, 0.7, 0.7]
+pos = [0, 15, 25]

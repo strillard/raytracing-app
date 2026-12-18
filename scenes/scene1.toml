@@ -1,0 +1,71 @@
+[camera]
+centre = [0, -15, 10]
+dir = [0, 1, -0.4]
+haut = [0, 0, 1]
+largeur = 2.667
+hauteur = 2.0
+dist = 1
+
+[[plans]]
+depuisVetP = [[0, 0, 1], [0, 0, 0]]
+couleur = [0.75, 1, 0.75]
+reflexion = 0.6
+
+[[plans]]
+depuisVetP = [[0, -1, 0], [0, 20, 0]]
+couleur = [0.95, 0.55, 0.25]
+ka = 0.1
+reflexion = 0.9
+
+[[plans]]
+depuisVetP = [[0, 1, 0], [0, -20, 0]]
+couleur = [0.95, 0.55, 0.25]
+ka = 0.1
+reflexion = 0.9
+
+[[cones]]
+dir = [0, 0, -1]
+sommet = [0, 0, 7]
+taille = 8
+angle = 30
+couleur = [0.6, 0, 0]
+reflexion = 0.0
+
+[[cones]]
+dir = [0, 0, -1]
+sommet = [10, 0, 4]
+taille = 8
+angle = 30
+couleur = [0.6, 0, 0]
+
+[[cones]]
+dir = [0, 0, -1]
+sommet = [-10, 0, 4]
+taille = 8
+angle = 30
+couleur = [0.6, 0, 0]
+
+[[spheres]]
+centre = [10, 0, 6]
+rayon = 1
+couleur = [0.22, 0.13, 0.73]
+
+[[spheres]]
+centre = [-10, 0, 6]
+rayon = 1
+couleur = [0.22, 0.13, 0.73]
+
+[[lumieresAmbiantes]]
+couleur = [0.1, 0.1, 0.1]
+
+[[lumieresPonctuelles]]
+couleur = [0.1, 0.1, 0.1]
+pos = [30, 0, 20]
+
+[[lumieresPonctuelles]]
+couleur = [0.1, 0.1, 0.1]
+pos = [-30, 0, 20]
+
+[[lumieresPonctuelles]]
+couleur = [0.8, 0.8, 0.8]
+pos = [0, -15, 50]

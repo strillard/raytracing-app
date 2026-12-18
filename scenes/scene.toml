@@ -1,0 +1,52 @@
+[camera]
+centre = [0,5,12]
+dir_point = [0,1,0]
+haut = [0,1,0]
+largeur = 7.48125
+hauteur = 5.6
+
+[[spheres]]
+centre = [2.5,4,0]
+rayon = 2
+couleur = [0.75, 0.75, 1]
+kt = 0
+milieu1 = 1
+reflexion = 0
+speculaire = [1, 0, 1]
+diffuse = [1, 0, 1]
+ks = 0.8
+ka = 0.3
+kd = 0.8
+
+[[spheres]]
+centre = [-3.5, 3, 0.5]
+rayon = 3
+couleur = [1, 0.75, 0.75]
+reflexion = 0.75
+
+[[spheres]]
+centre = [3.5, 4, 5]
+rayon = 1
+couleur = [1, 1, 1]
+kt = 0.85
+reflexion = 0.15
+milieu1 = 1.5
+
+[[plans]]
+depuisVetP = [[0.2,0,1], [0,0,-10]]
+couleur = [0.95, 0.55, 0.25]
+ka = 0.1
+reflexion = 0.0
+
+[[plans]]
+depuisVetP = [[0,1,0], [0,0,0]]
+couleur = [0.75, 1, 0.75]
+reflexion = 0.6
+
+[[lumieresAmbiantes]]
+couleur = [0.1, 0.1, 0.1]
+
+
+[[lumieresPonctuelles]]
+couleur = [0.9, 0.9, 0.9]
+pos = [-1, 40, 10]

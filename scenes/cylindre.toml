@@ -1,0 +1,25 @@
+[camera]
+centre = [0, 0, -1.5]
+dir = [0, 1, 0.5]
+haut = [0, 0, 1]
+largeur = 2.667
+hauteur = 2.0
+dist = 1
+
+[[cylindres]]
+centre = [0, 2, 0.5]
+rayon = 1
+taille = 2
+couleur = [1, 0, 0]
+
+[[plans]]
+depuisVetP = [[0, -0.89442718, -0.44721359], [0, 13.4164076, 5.20820379]]
+couleur = [0.95, 0.55, 0.25]
+ka = 0.1
+
+[[lumieresAmbiantes]]
+couleur = [0.1, 0.1, 0.1]
+
+[[lumieresPonctuelles]]
+couleur = [0.8, 0.8, 0.8]
+pos = [7, -5, 0]
