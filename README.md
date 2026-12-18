@@ -4,7 +4,9 @@ Project made in BUT 2 at "l'IUT du Limousin". The ray tracing renderer code is n
 
 Original project was in a private repo, so I made this one to make it publicly available.
 
-Works on Windows and Linux.
+Works on Windows and Linux (need java installed).
+
+`java -jar ./RayTracingapp-1.0.jar`
 
 In `/scenes` you can find .toml files that this program uses to generate renders.
 
