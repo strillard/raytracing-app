@@ -178,7 +178,7 @@ public class MainController {
 
 
                 } catch (IOException | InterruptedException e) {
-                    System.out.println();
+                    System.out.println(e.toString());
                     System.err.println("Erreur : la tache a été annulée");
 
                 } catch (Exception e) {
